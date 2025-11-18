@@ -61,7 +61,7 @@ export default function Home() {
         <div className="flex items-center gap-4">
           <div className="w-14 h-14 rounded-2xl overflow-hidden ring-4 ring-indigo-500 shadow-lg relative">
             <Image
-              src="https://drive.google.com/uc?export=view&id=1xkWXhmwt4u19t-fjVJM3uLF8N70I6EWD"
+              src="/harshsoni.jpeg"
               alt="Harsh Soni"
               fill
               className="object-cover"
